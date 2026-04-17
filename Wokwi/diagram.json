@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "author": "Kira Stels",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -66.6, "left": -221.4, "attrs": {} },
+    {
+      "type": "wokwi-lcd2004",
+      "id": "lcd1",
+      "top": -41.6,
+      "left": 274.4,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -137.8,
+      "left": -67.2,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "lcd1:VCC", "uno:5V", "red", [ "h-153.6", "v220.9", "h-192" ] ],
+    [ "lcd1:SDA", "uno:A4", "green", [ "h-144", "v221", "h-105.6" ] ],
+    [ "lcd1:SCL", "uno:A5", "green", [ "h-134.4", "v221.1", "h-105.6" ] ],
+    [ "lcd1:GND", "uno:GND.2", "black", [ "h-163.2", "v220.8", "h-172.8" ] ],
+    [ "btn1:1.r", "uno:2", "green", [ "v0", "h29" ] ],
+    [ "btn1:2.l", "uno:GND.1", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
